@@ -1,0 +1,32 @@
+{
+    "name": "mcp-server-imas",
+    "version": "0.0.1",
+    "description": "MCP server IMAS",
+    "license": "MIT",
+    "author": "Tug Grall -- @tgrall",
+    "homepage": "https://tgrall.github.io",
+    "type": "module",
+    "bin": {
+        "mcp-server-imas": "dist/index.js"
+    },
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "tsc && shx chmod +x dist/*.js && npm run copy-assets",
+        "copy-assets": "copyfiles 'schemas/**/*' 'docs/**/*' dist/",
+        "prepare": "npm run build",
+        "watch": "tsc --watch"
+    },
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "^1.7.0",
+        "@types/node-fetch": "^2.6.12",
+        "zod": "^3.24.2",
+        "zod-to-json-schema": "^3.24.5"
+    },
+    "devDependencies": {
+        "copyfiles": "^2.4.1",
+        "shx": "^0.4.0",
+        "typescript": "^5.8.2"
+    }
+}

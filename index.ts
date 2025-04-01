@@ -30,12 +30,12 @@ server.setRequestHandler(ListToolsRequestSchema, async () => {
     tools: [
       {
         name: "list_schemas",
-        description: "Retrieve all schemas and documentation available in the server.",
+        description: "Retrieve all IMAS schemas and documentation available in the server.",
         inputSchema: zodToJsonSchema(z.object({})), 
       },
       {
         name: "get_schema",
-        description: "Retrieve a specific schema by name.",
+        description: "Retrieve a specific IMAS schema by name.",
         inputSchema: zodToJsonSchema(z.object({
           name: z.string(),
         })),

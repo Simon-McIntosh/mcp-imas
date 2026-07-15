@@ -19,7 +19,7 @@
         "watch": "tsc --watch"
     },
     "dependencies": {
-        "@modelcontextprotocol/sdk": "^1.7.0",
+        "@modelcontextprotocol/sdk": "^1.26.0",
         "@types/node-fetch": "^2.6.12",
         "zod": "^3.24.2",
         "zod-to-json-schema": "^3.24.5"
